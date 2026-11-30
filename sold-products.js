@@ -143,4 +143,117 @@ const soldProducts = [
     color: "Salmon, Neon Yellow, Light Blue, Dark Purple",
     image: "Salmon, Neon Yellow, Light Blue, Dark Purple.jpg"
   }
+,
+  {
+    category: "Chainlinks",
+    subcategory: "Holy Spirit Chainlinks",
+    style: "",
+    color: "Grape, Cerulean Blue, Light Salmon Pink",
+    image: "Grape, Cerulean Blue, Light Salmon Pink.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Emmanuel",
+    style: "",
+    color: "Glow Purple, Shiny Purple, Pink",
+    image: "Glow Purple, Shiny Purple, Pink.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Emmanuel",
+    style: "",
+    color: "Neon Pink, Shiny Purple, Shiny White",
+    image: "Neon Pink, Shiny Purple, Shiny White.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Emmanuel",
+    style: "",
+    color: "Shiny Lime Green, Shiny Pink, Navy Blue",
+    image: "Shiny Lime Green, Shiny Pink, Navy Blue.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Eternity Cross",
+    style: "",
+    color: "Shiny Lime Green, Black, Sparkle Sapphire Blue",
+    image: "Shiny Lime Green, Black, Sparkle Sapphire Blue.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Healer",
+    style: "",
+    color: "Shiny Blue, Plum, Sparkle Lime Green, Glow Red",
+    image: "Shiny Blue, Plum, Sparkle Lime Green, Glow Red.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Healer",
+    style: "",
+    color: "Shiny Pink, Sparkle Royal Blue, Sparkle Dark Purple, Pale Yellow",
+    image: "Shiny Pink, Sparkle Royal Blue, Sparkle Dark Purple, Pale Yellow.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Healer",
+    style: "",
+    color: "Shiny Yellow, Glow White, Black",
+    image: "Shiny Yellow, Glow White, Black.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Healer",
+    style: "",
+    color: "Glow Red, Sparkle Red, Shiny Red",
+    image: "Glow Red, Sparkle Red, Shiny Red.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Healer",
+    style: "",
+    color: "Glow White, Shiny White, Light Blue",
+    image: "Glow White, Shiny White, Light Blue.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Holy Spirit Cross",
+    style: "",
+    color: "Hunter Green, Gray, Shiny Orange",
+    image: "Hunter Green, Gray, Shiny Orange.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Holy Spirit Cross",
+    style: "",
+    color: "Neon Pink, Pale Yellow, Shiny Light Blue",
+    image: "Neon Pink, Pale Yellow, Shiny Light Blue.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Holy Spirit Cross",
+    style: "",
+    color: "Sparkle Purple, Sparkle Sapphire Blue, Pink",
+    image: "Sparkle Purple, Sparkle Sapphire Blue, Pink.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Shalom",
+    style: "",
+    color: "Shiny Pink, Glow White, Black",
+    image: "Shiny Pink, Glow White, Black.jpg"
+  },
+  {
+    category: "Crosses",
+    subcategory: "Spiral Cross",
+    style: "",
+    color: "Light Tan, Brown, Gold",
+    image: "Light Tan, Brown, Gold.jpg"
+  },
+  {
+    category: "Ropes",
+    subcategory: "Brave Rope",
+    style: "",
+    color: "Shiny Red, Blue, White",
+    image: "Shiny Red, Blue, White.jpg"
+  }
 ];
