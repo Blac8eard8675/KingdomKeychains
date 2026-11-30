@@ -256,4 +256,20 @@ const soldProducts = [
     color: "Shiny Red, Blue, White",
     image: "Shiny Red, Blue, White.jpg"
   }
+  ,
+  {
+    category: "Ropes",
+    subcategory: "Eternity",
+    style: "",
+    color: "Leaf Green, Blue Gray, Bubble Gum Pink",
+    image: "Leaf Green, Blue Gray, BubbleGum Pink.webp"
+  },
+  {
+    category: "Ropes",
+    subcategory: "Eternity",
+    style: "",
+    color: "Magenta, Light Blue, Black",
+    image: "Magenta, Light Blue, Black.webp"
+  }
+
 ];
