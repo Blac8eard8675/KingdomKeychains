@@ -4,13 +4,6 @@ const products = [
     category: "Bracelets",
     subcategory: "God's Knot Dead",
     style: "DNA Knot",
-    color: "Black, Orange, Green",
-    image: "Black, Orange, Green.jpg"
-  },
-  {
-    category: "Bracelets",
-    subcategory: "God's Knot Dead",
-    style: "DNA Knot",
     color: "Neon Pink, White, Light Blue",
     image: "Neon Pink, White, Light Blue.jpg"
   },
