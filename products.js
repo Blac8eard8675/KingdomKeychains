@@ -2777,5 +2777,92 @@ const products = [
     image: "Turtle Green, Leaf Green.jpg"
   },
 
-   ]; 
+   
+  // NEW PRODUCTS - DECEMBER 3, 2026
 
+  // BRACELETS - GOD'S KNOT DEAD - GOD'S KNOT
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "God's Knot",
+    color: "White, Black",
+    image: "White, Black.jpg"
+  },
+
+  // BRACELETS - GOD'S KNOT DEAD - GOD'S DNA
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "God's DNA",
+    color: "Yellow, Black",
+    image: "Yellow, Black.jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "God's DNA",
+    color: "Black, White, Yellow",
+    image: "Black, White, Yellow.jpg"
+  },
+
+  // BRACELETS - GOD'S KNOT DEAD - DNA KNOT
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "Black, White",
+    image: "DNA Knot Black, White .jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "White, Red, Black",
+    image: "White, Red, Black.jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "Black, White, Neon Pink",
+    image: "Black, White, Neon Pink.jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "Black, Yellow",
+    image: "Black, Yellow.jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "Red, White, Green",
+    image: "Red, White, Green.jpg"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "DNA Knot",
+    color: "Dark Purple, White",
+    image: "Dark Purple, White.jpg"
+  },
+
+  // CHAINLINKS - JESUS FISH - MINNOWS
+  {
+    category: "Chainlinks",
+    subcategory: "Jesus Fish",
+    style: "Minnows",
+    color: "Black, White",
+    image: "Minnow Black, White.jpg"
+  },
+  {
+    category: "Chainlinks",
+    subcategory: "Jesus Fish",
+    style: "Minnows",
+    color: "White",
+    image: "White.jpg"
+  },
+
+];
