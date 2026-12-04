@@ -7,13 +7,6 @@ const products = [
     color: "Neon Pink, White, Light Blue",
     image: "Neon Pink, White, Light Blue.jpg"
   },
-  {
-    category: "Bracelets",
-    subcategory: "God's Knot Dead",
-    style: "God's DNA",
-    color: "Shiny Neon Orange, Neon Orange, Dark Green",
-    image: "Shiny Neon Orange, Neon Orange, Dark Green.jpg"
-  },
 
   // BRACELETS - GOD'S KNOT DEAD - GOD'S KNOT
   {
