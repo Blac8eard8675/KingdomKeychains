@@ -270,6 +270,12 @@ const soldProducts = [
     style: "",
     color: "Magenta, Light Blue, Black",
     image: "Magenta, Light Blue, Black.webp"
+  },
+  {
+    category: "Bracelets",
+    subcategory: "God's Knot Dead",
+    style: "God's DNA",
+    color: "Shiny Neon Orange, Neon Orange, Dark Green",
+    image: "Shiny Neon Orange, Neon Orange, Dark Green.jpg"
   }
-
 ];
